@@ -8,7 +8,7 @@ So far it's taken me to 10K followers in 29 days and 1.5 million views in 90 day
 - [codex-reel-editor](https://github.com/nicolapocock/codex-reel-editor) is the same reel editor for Codex, on a Mac.
 - [claude-reel-effects](https://github.com/nicolapocock/claude-reel-effects) makes seven reel effects from your own talking clip.
 - [paper-doll-reel](https://github.com/nicolapocock/paper-doll-reel) turns your face and outfit screenshots into a paper doll stop-motion reel.
-- [friends-framework](https://github.com/nicolapocock/friends-framework) is a marketing team as AI agents, with a 17-page guide.
+- [friends-framework](https://github.com/nicolapocock/friends-framework) is a marketing team as AI agents: six specialists, an operator and a watchdog, named after Friends characters.
 
 If one of these saves you an edit, a star really helps other marketers find it.
 
